@@ -302,10 +302,13 @@ def _ensure_lgbm_loaded():
             p = os.path.join(SAVED, n)
             if os.path.exists(p): return p
         return os.path.join(SAVED, names[-1])
-    MODEL_PATH = _pick('previral_lgbm_v5.joblib', 'previral_lgbm_v5_cal.joblib',
+    # v6_ig = v6 retrained on the 183,276-row Instagram-augmented set (README metrics),
+    # isotonic-calibrated (cv="prefit"). Falls back to v5 if the v6 files are absent.
+    MODEL_PATH = _pick('previral_lgbm_v6_ig_cal.joblib', 'previral_lgbm_v6_ig.joblib',
+                       'previral_lgbm_v5.joblib', 'previral_lgbm_v5_cal.joblib',
                        'previral_lgbm_v4.joblib', 'previral_lgbm_v3.joblib',
                        'previral_lgbm.joblib')
-    COLS_PATH  = _pick('feature_columns_v5.joblib', 'feature_columns_v4.joblib',
+    COLS_PATH  = _pick('feature_columns_v6_ig.joblib', 'feature_columns_v5.joblib', 'feature_columns_v4.joblib',
                        'feature_columns_v3.joblib', 'feature_columns.joblib')
     try:
         _lgbm_model        = joblib.load(MODEL_PATH)
