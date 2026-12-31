@@ -6,6 +6,8 @@
 **Live Demo:** [previral-in-268278227902.asia-south1.run.app](https://previral-in-268278227902.asia-south1.run.app)  
 **Author:** Anshuman Mishra · atulvatsamishra@gmail.com
 
+> Built under Deuglo, where I am an ML Intern.
+
 ---
 
 ## 📊 Model Performance (v6)
