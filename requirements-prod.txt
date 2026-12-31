@@ -25,7 +25,7 @@ pandas<2.0.0
 # Counterfactual Engine
 dice-ml==0.11
 
-# Gemini AI Integration (XPRIZE submission — core feature)
+# Gemini AI Integration (core feature)
 google-genai>=1.0.0
 
 # Utilities

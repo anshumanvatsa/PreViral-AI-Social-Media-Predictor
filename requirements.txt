@@ -30,7 +30,7 @@ pandas==2.2.2
 # Counterfactual Engine
 dice-ml==0.11
 
-# Gemini AI Integration (XPRIZE submission — core feature)
+# Gemini AI Integration (core feature)
 # Uses NEW google-genai SDK (google-generativeai is deprecated as of 2025)
 google-genai>=1.0.0
 
