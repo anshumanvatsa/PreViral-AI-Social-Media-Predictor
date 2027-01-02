@@ -14,8 +14,10 @@ research/
 reports/
 *.csv
 
-# Exclude huge calibrated models (500MB+ each) — only need v5 (87MB)
+# Exclude unused models — production only needs previral_lgbm_v6_ig_cal.joblib (~18MB)
 models/saved/previral_lgbm_v5_cal.joblib
+models/saved/previral_lgbm_v5.joblib
+models/saved/previral_lgbm_v6_ig.joblib
 models/saved/previral_lgbm_v6_cal.joblib
 models/saved/previral_lgbm_v6.joblib
 models/saved/previral_lgbm_v4.joblib

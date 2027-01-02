@@ -22,8 +22,8 @@ COPY hashtag_db/ hashtag_db/
 COPY data/ data/
 COPY models/__init__.py models/__init__.py
 COPY models/train_lstm.py models/train_lstm.py
-COPY models/saved/previral_lgbm_v5.joblib models/saved/previral_lgbm_v5.joblib
-COPY models/saved/feature_columns_v5.joblib models/saved/feature_columns_v5.joblib
+COPY models/saved/previral_lgbm_v6_ig_cal.joblib models/saved/previral_lgbm_v6_ig_cal.joblib
+COPY models/saved/feature_columns_v6_ig.joblib models/saved/feature_columns_v6_ig.joblib
 COPY models/saved/trajectory_lstm_best.pt models/saved/trajectory_lstm_best.pt
 COPY models/saved/trajectory_scaler.joblib models/saved/trajectory_scaler.joblib
 COPY models/saved/trajectory_target_max.joblib models/saved/trajectory_target_max.joblib

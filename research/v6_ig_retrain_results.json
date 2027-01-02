@@ -1,0 +1,82 @@
+{
+  "42": {
+    "f1_cal": 0.7804137541481324,
+    "auc_cal": 0.864574055208664,
+    "f1_base": 0.7776257023483648,
+    "auc_base": 0.8647302267200295,
+    "iters": 3000,
+    "per_platform": {
+      "facebook": 0.756,
+      "instagram": 0.6939,
+      "linkedin": 0.7808,
+      "reddit": 0.8358,
+      "tiktok": 0.8138,
+      "twitter": 0.7901,
+      "youtube": 0.8807
+    }
+  },
+  "123": {
+    "f1_cal": 0.7776142441756112,
+    "auc_cal": 0.8642390107152635,
+    "f1_base": 0.7767185869995323,
+    "auc_base": 0.8645564978875433,
+    "iters": 2982,
+    "per_platform": {
+      "facebook": 0.7389,
+      "instagram": 0.6834,
+      "linkedin": 0.76,
+      "reddit": 0.7971,
+      "tiktok": 0.8141,
+      "twitter": 0.7931,
+      "youtube": 0.8806
+    }
+  },
+  "456": {
+    "f1_cal": 0.7762666376527763,
+    "auc_cal": 0.8643544338938571,
+    "f1_base": 0.7767599538372764,
+    "auc_base": 0.8646964960233712,
+    "iters": 2999,
+    "per_platform": {
+      "facebook": 0.7751,
+      "instagram": 0.6793,
+      "linkedin": 0.75,
+      "reddit": 0.7704,
+      "tiktok": 0.8105,
+      "twitter": 0.7927,
+      "youtube": 0.882
+    }
+  },
+  "789": {
+    "f1_cal": 0.7742359994151192,
+    "auc_cal": 0.8651934118728539,
+    "f1_base": 0.7781582267075149,
+    "auc_base": 0.8654123848766322,
+    "iters": 2990,
+    "per_platform": {
+      "facebook": 0.7476,
+      "instagram": 0.6764,
+      "linkedin": 0.7681,
+      "reddit": 0.8397,
+      "tiktok": 0.8078,
+      "twitter": 0.7888,
+      "youtube": 0.8811
+    }
+  },
+  "2024": {
+    "f1_cal": 0.7788687299893277,
+    "auc_cal": 0.8647555452503211,
+    "f1_base": 0.7771774367840933,
+    "auc_base": 0.8649661643034169,
+    "iters": 2996,
+    "per_platform": {
+      "facebook": 0.7429,
+      "instagram": 0.6863,
+      "linkedin": 0.7724,
+      "reddit": 0.8029,
+      "tiktok": 0.8171,
+      "twitter": 0.7924,
+      "youtube": 0.8807
+    }
+  }
+}
